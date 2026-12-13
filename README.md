@@ -1,2 +1,2 @@
 # git-learn
-this is 
+this is a
